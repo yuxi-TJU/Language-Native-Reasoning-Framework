@@ -1,0 +1,6 @@
+# Your task:
+
+1. Integrate valuable insights from the new literature with the existing guide
+2. Output only the fully updated, complete guide
+3. Add subsections or paragraphs as needed to avoid overly long sections
+4. Ensure each section is logically coherent and free of redundancy

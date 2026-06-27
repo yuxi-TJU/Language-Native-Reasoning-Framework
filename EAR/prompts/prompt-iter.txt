@@ -1,0 +1,22 @@
+Carefully review the following literature and develop a comprehensive guide on {{domain}}.
+
+{% if has_previous %}
+
+{{ how_to_update }}
+
+# Previous Analysis:
+
+{{ previous_analysis }}
+
+{% else %}
+# Example Template:
+
+{{ template }}
+
+{% endif %}
+
+---
+
+# Literature
+
+{{ literature }}

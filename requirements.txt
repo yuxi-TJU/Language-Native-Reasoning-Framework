@@ -1,0 +1,9 @@
+# Core numerical and retrieval dependencies
+numpy==1.26.4
+scipy==1.12.0
+nltk==3.8.1
+tqdm==4.66.5
+
+# EAR prompt rendering and LLM client
+jinja2==3.1.4
+openai==2.8.1

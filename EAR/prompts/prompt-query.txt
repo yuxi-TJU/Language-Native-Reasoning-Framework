@@ -1,0 +1,7 @@
+User Query:
+
+{{ user_query }}
+
+Please answer or provide recommendations for the above query based on the following evidence-based guidelines (summarized from the literature):
+
+{{ guideline }}

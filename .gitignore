@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+logs/
+outputs/
+runs/
+data/
+vectors/
+*.pkl
+*.faiss
+*.bin
+*.db
+*.sqlite
+

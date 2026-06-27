@@ -1,0 +1,26 @@
+The following is the specified output format:
+
+# A General Guide to Nucleoside Gelation Prediction
+
+## 1. Title
+
+### 1.1 Subtitle
+
+#### 1.1.1 Sub-subtitle (if needed)
+
+Chemical Principles (unified paragraph):
+ - Explanation of the principles.
+
+Concrete Experience (unified paragraph):
+ - Specific experimental experiences related to principles.
+
+### 1.2 Subtitle
+
+Chemical Principles (unified paragraph):
+ - Explanation of the principles.
+
+Concrete Experience (unified paragraph):
+ - Specific experimental experiences related to principles.
+
+## 2. Title
+... (Add more titles and subtitles as needed)
