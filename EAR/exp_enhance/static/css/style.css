@@ -1,0 +1,115 @@
+/* General Styles */
+body {
+    padding-bottom: 60px; /* Space for status bar */
+}
+
+/* CodeMirror Customization */
+.CodeMirror {
+    height: 300px;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+}
+
+/* Generation List */
+.generation-content {
+    max-height: 600px;
+    overflow-y: auto;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+}
+
+.generation-content pre {
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+/* Generation Select */
+#generationSelect {
+    height: 300px;
+}
+
+#generationSelect option {
+    padding: 8px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+#generationSelect option:hover {
+    background-color: #e9ecef;
+}
+
+/* Query Result */
+.query-result {
+    min-height: 300px;
+    padding: 1rem;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    background-color: #f8f9fa;
+}
+
+.query-result pre {
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+/* Status Bar */
+.status-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+    z-index: 1000;
+}
+
+/* Progress Bar */
+.progress {
+    height: 0.5rem;
+}
+
+/* Card Customization */
+.card {
+    height: 100%;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+/* Form Controls */
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Button Customization */
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+/* Tab Customization */
+.nav-tabs .nav-link {
+    color: #495057;
+}
+
+.nav-tabs .nav-link.active {
+    color: #0d6efd;
+    border-color: #dee2e6 #dee2e6 #fff;
+}
+
+/* Prompt Preview */
+#promptPreviewEditor .CodeMirror {
+    background-color: #f8f9fa;
+}

@@ -1,0 +1,10 @@
+{
+  "batch_size": 4,
+  "total_docs": 200,
+  "epochs": 1,
+  "model": "gemini-2.5-pro-preview-06-05",
+  "temperature": 1,
+  "project_name": "generations",
+  "docs_id_file": "examples/judge_decisions.example.json",
+  "is_blank": false
+}
